@@ -15,15 +15,15 @@ DrawBot has an extensive list of commands. Ranging from art related ones to fun 
 ---
 ### Art related commands
 
+* ~draw
+* ~drawlewd
+* ~drawcombo
 * ~outfit
 * ~colour
 * ~color
 * ~colourshade
 * ~references
 * ~names
-* ~draw
-* ~drawlewd
-* ~drawcombo
 * ~study
 * ~fpose
 * ~poses
