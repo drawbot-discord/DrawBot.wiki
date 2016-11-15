@@ -21,7 +21,6 @@ DrawBot has an extensive list of commands. Ranging from art related ones to fun 
 * ~colourshade
 * ~references
 * ~names
-* ~lewd
 * ~draw
 * ~drawlewd
 * ~drawcombo
@@ -37,6 +36,7 @@ DrawBot has an extensive list of commands. Ranging from art related ones to fun 
 * ~8ball
 * ~zii
 * ~roll
+* ~lewd
 * ~wave
 * ~boop
 * ~slap
