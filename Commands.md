@@ -27,9 +27,9 @@ DrawBot has an extensive list of commands. Ranging from art related ones to fun 
 * ~study
 * ~fpose
 * ~poses
-* ~pout
 * ~refs
 * ~addref
+* ~pokemon
 
 ---
 ### Fun commands
@@ -50,8 +50,7 @@ DrawBot has an extensive list of commands. Ranging from art related ones to fun 
 * ~told
 * ~rekt
 * ~randomchar
-* ~pokemon
-
+* ~pout
 ---
 DrawBot also hosts a currency system for when you want to give a friend or artist some other kind of feedback for their art! Everyone likes getting hearts!
 ### Bank commands
