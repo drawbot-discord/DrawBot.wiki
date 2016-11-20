@@ -24,6 +24,7 @@ DrawBot has an extensive list of commands. Ranging from art related ones to fun 
 * ~colourshade
 * ~references
 * ~names
+* ~fantasynames
 * ~study
 * ~fpose
 * ~poses
