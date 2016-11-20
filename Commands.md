@@ -12,7 +12,7 @@ DrawBot has an extensive list of commands. Ranging from art related ones to fun 
 
 HELP COMMANDS| DESCRIPTION | USAGE 
 ---|----|----|----
-Help | Get info about other commands | ~help draw | 
+Help | Get info about other commands | ~help (command)| 
 Commands | Gets a list of commands | ~commands 
 Info | Gives a small summary about Drawbot | ~info
 ___
