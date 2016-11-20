@@ -58,3 +58,11 @@ pun | Generate a joke | ~pun
 told | Post a list telling someone how told they are | ~told
 rekt | Post a list of how rekt someone is | ~rekt
 pout | Posts a random pouty face | ~pout
+___
+
+###DrawBot also hosts a currency system for when you want to give a friend or artist some other kind of feedback for their art! Everyone likes getting hearts!  
+
+BANK COMMANDS | DESCRIPTION | USAGE
+---|---|---
+Bank | Fetches your current bank balance, or another user | ~bank / ~bank @user
+Give | Give your friends hearts or salt! | ~give @user (amount) (hearts/salt)
