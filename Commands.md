@@ -44,6 +44,7 @@ FUN COMMANDS | DESCRIPTION | USAGE
 8ball | Ask the 8ball a yes or no question, get an answer! | ~8ball (question)
 zii | 8ball clone, with personality! | ~zii (question)
 roll | Roll a dice, receive a random number! | ~roll 1d20)
+pick | Use DrawBot to choose things for you | ~pick choice 1, choice 2
 lewd | Post a random lewd reaction | ~lewd
 wave | Wave at someone! | ~wave @user
 boop | Boop someone! | ~boop @user
