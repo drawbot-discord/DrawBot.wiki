@@ -10,60 +10,60 @@ DrawBot has an extensive list of commands. Ranging from art related ones to fun 
 
 
 
-HELP COMMANDS| DESCRIPTION | USAGE 
----|----|----|----
-Help | Get info about other commands | ~help (command)| 
-Commands | Gets a list of commands | ~commands 
-Info | Gives a small summary about Drawbot | ~info
+HELP COMMANDS| DESCRIPTION | USAGE | ROLE REQUIRED
+---|----|----|----|---
+Help | Get info about other commands | ~help (command) | No role required
+Commands | Gets a list of commands | ~commands | No role required
+Info | Gives a small summary about Drawbot | ~info | No role required
 ___
 
-ART COMMANDS | DESCRIPTION | USAGE
----|----|----|----
-Draw | Generate a random thing to draw! | ~draw
-DrawLewd | Generate a random lewd thing to draw! | ~drawlewd
-DrawCombo | Generate a more random thing to draw! | ~drawcombo
+ART COMMANDS | DESCRIPTION | USAGE | ROLE REQUIRED
+---|----|----|----|---
+Draw | Generate a random thing to draw! | ~draw | No role required
+DrawLewd | Generate a random lewd thing to draw! | ~drawlewd | lewd
+DrawCombo | Generate a more random thing to draw! | ~drawcombo | No role required
 Outfit | Generate a random outfit for you, or your character! | ~outfit
-Pokemon | Gets a random pokemon for you to draw | ~pokemon
-Colour | Generate a random set of complementary colours! | ~colour
-Color | Generate a random set of complementary colors! You Yankee! | ~color
-Colourshade | Generate shades of a random character | ~colourshade
-References | Produces a list of references for you to choose from! | ~references (name of reference)
-Names | Generate 8 random names from a 1990 census, 4 male, 4 female | ~names
-Fantasynames | Generate a random fantasy name! | ~fantasyname
-Randomchar | Generate a random fantasy character (Pathfinder/DnD) | ~randomchar
-Study | Generate a random bodypart to practice drawing! | ~study
-Fpose | Generate a random female image as a drawing reference (NSFW) | ~fpose
-Poses | Get two lists of poses to draw from! (Use ~roll # to choose) | ~poses
-Refs | Get the reference of a fellow artist! | ~refs @user
-Addref | Add a reference for you/your character! | ~addref (image link)
+Pokemon | Gets a random pokemon for you to draw | ~pokemon | No role required
+Colour | Generate a random set of complementary colours! | ~colour | No role required
+Color | Generate a random set of complementary colors! You Yankee! | ~color | No role required
+Colourshade | Generate shades of a random character | ~colourshade | No role required
+References | Produces a list of references for you to choose from! | ~references (name of reference) | No role required
+Names | Generate 8 random names from a 1990 census, 4 male, 4 female | ~names | No role required
+Fantasynames | Generate a random fantasy name! | ~fantasyname | No role required
+Randomchar | Generate a random fantasy character (Pathfinder/DnD) | ~randomchar | No role required
+Study | Generate a random bodypart to practice drawing! | ~study | No role required
+Fpose | Generate a random female image as a drawing reference (NSFW) | ~fpose | nsfw
+Poses | Get two lists of poses to draw from! (Use ~roll # to choose) | ~poses | No role required
+Refs | Get the reference of a fellow artist! | ~refs @user | No role required
+Addref | Add a reference for you/your character! | ~addref (image link) | No role required
 
 ___
 
-FUN COMMANDS | DESCRIPTION | USAGE
---- | --- | ---
-8ball | Ask the 8ball a yes or no question, get an answer! | ~8ball (question)
-zii | 8ball clone, with personality! | ~zii (question)
-roll | Roll a dice, receive a random number! | ~roll 1d20)
-pick | Use DrawBot to choose things for you | ~pick choice 1, choice 2
-lewd | Post a random lewd reaction | ~lewd
-wave | Wave at someone! | ~wave @user
-boop | Boop someone! | ~boop @user
-slap | Slap someone! | ~slap @user
-rub | Rub someone! | ~rub @user
-grope | Grope someone! | ~grope @user
-hug | Hug someone! | ~hug @user
-hump | Hump someone! | ~hump @user
-spray | Spray someone with water! | ~spray @user
-snek | Post a random snek image | ~snek
-pun | Generate a joke | ~pun
-told | Post a list telling someone how told they are | ~told
-rekt | Post a list of how rekt someone is | ~rekt
-pout | Posts a random pouty face | ~pout
+FUN COMMANDS | DESCRIPTION | USAGE| ROLE REQUIRED
+--- | --- | ---|---
+8ball | Ask the 8ball a yes or no question, get an answer! | ~8ball (question) | No role required
+zii | 8ball clone, with personality! | ~zii (question) | zii
+roll | Roll a dice, receive a random number! | ~roll 1d20) | No role required
+pick | Use DrawBot to choose things for you | ~pick choice 1, choice 2 | No role required
+lewd | Post a random lewd reaction | ~lewd | No role required
+wave | Wave at someone! | ~wave @user | playful
+boop | Boop someone! | ~boop @user | playful
+slap | Slap someone! | ~slap @user | playful
+rub | Rub someone! | ~rub @user | playful
+grope | Grope someone! | ~grope @user | playful
+hug | Hug someone! | ~hug @user | playful
+hump | Hump someone! | ~hump @user | playful
+spray | Spray someone with water! | ~spray @user | playful
+snek | Post a random snek image | ~snek | playful
+pun | Generate a joke | ~pun | pun
+told | Post a list telling someone how told they are | ~told | spam
+rekt | Post a list of how rekt someone is | ~rekt | spam
+pout | Posts a random pouty face | ~pout | No role required
 ___
 
 ###DrawBot also hosts a currency system for when you want to give a friend or artist some other kind of feedback for their art! Everyone likes getting hearts!  
 
-BANK COMMANDS | DESCRIPTION | USAGE
----|---|---
-Bank | Fetches your current bank balance, or another user | ~bank / ~bank @user
-Give | Give your friends hearts or salt! | ~give @user (amount) (hearts/salt)
+BANK COMMANDS | DESCRIPTION | USAGE | ROLE REQUIRED
+---|---|---|---
+Bank | Fetches your current bank balance, or another user | ~bank / ~bank @user | banker
+Give | Give your friends hearts or salt! | ~give @user (amount) (hearts/salt) | banker
