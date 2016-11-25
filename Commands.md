@@ -1,8 +1,10 @@
 # Welcome to the DrawBot wiki!
 
 ### If you've come looking for DrawBot's commands and explanations you've come to the right place!
-DrawBot has an extensive list of commands. Ranging from art related ones to fun silly ones.
-Some commands require DrawBot to have a certain role to work, be sure to read which one needs what!
+DrawBot has an extensive list of commands. Ranging from art related ones to fun silly ones.  
+  
+  
+**Some commands require DrawBot to have a certain role to work, be sure to read which one needs what!**
 
 ---
 
