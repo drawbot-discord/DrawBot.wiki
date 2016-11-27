@@ -61,7 +61,7 @@ pun | Generate a joke | ~pun | pun
 told | Post a list telling someone how told they are | ~told | spam
 rekt | Post a list of how rekt someone is | ~rekt | spam
 pout | Posts a random pouty face | ~pout | No role required
-e621 | Search for an image on e621.net | ~e621 (search item) | e621
+e621 | Search for an image on e621.net | ~e621 (search item) | nsfw
 ___
 
 ###DrawBot also hosts a currency system for when you want to give a friend or artist some other kind of feedback for their art! Everyone likes getting hearts!  
