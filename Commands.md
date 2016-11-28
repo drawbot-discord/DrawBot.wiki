@@ -4,7 +4,8 @@
 DrawBot has an extensive list of commands. Ranging from art related ones to fun silly ones.  
   
   
-**Some commands require DrawBot to have a certain role to work, be sure to read which one needs what!**
+**Some commands require DrawBot to have a certain role to work, and be able to _delete messages_! Be sure to read which one needs what!**
+
 
 ---
 
