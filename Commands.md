@@ -35,6 +35,7 @@ References | Produces a list of references for you to choose from! | ~references
 Names | Generate 8 random names from a 1990 census, 4 male, 4 female | ~names | No role required
 Fantasynames | Generate a random fantasy name! | ~fantasyname | No role required
 Randomchar | Generate a random fantasy character (Pathfinder/DnD) | ~randomchar | No role required
+Pc | Generate a random fantasy character (Pathfinder/DnD) | ~pc | No role required
 Study | Generate a random bodypart to practice drawing! | ~study | No role required
 Fpose | Generate a random female image as a drawing reference (NSFW) | ~fpose | nsfw
 Poses | Get two lists of poses to draw from! (Use ~roll # to choose) | ~poses | No role required
