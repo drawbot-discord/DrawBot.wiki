@@ -64,7 +64,7 @@ pun | Generate a joke | ~pun | pun
 told | Post a list telling someone how told they are | ~told | spam
 rekt | Post a list of how rekt someone is | ~rekt | spam
 pout | Posts a random pouty face | ~pout | No role required
-e621 | Search for an image on e621.net | ~e621 (search item) | nsfw
+e621 | Search for an image on e621.net | ~e621 (search item) | e621
 joke | Tells and offensive joke | ~joke | offensive
 ___
 
