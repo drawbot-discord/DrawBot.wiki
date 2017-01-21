@@ -66,6 +66,7 @@ noogie | Give someone a noogie! | ~noogie @user | playful
 smell | Smell someone or something! | ~smell @user | playful
 lick | lick someone or something! | ~lick @user | playful
 kick | Kick someone! | ~kick @user | playful
+chop | Karate chop someone! | ~chop @user | playful
 squeeze | Squeeze someone! | ~squeeze@user | playful
 arrest | Arrest someone! | ~arrest @user | playful
 sharpie | Draw with a sharpie! | ~sharpie @user | playful
