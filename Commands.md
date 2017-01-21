@@ -58,6 +58,14 @@ rub | Rub someone! | ~rub @user | playful
 grope | Grope someone! | ~grope @user | playful
 hug | Hug someone! | ~hug @user | playful
 hump | Hump someone! | ~hump @user | playful
+bite | Bite someone! | ~bite @user | playful
+smack | Smack someone! | ~smack @user | playful
+punch | Punch someone! | ~punch @user | playful
+noogie | Give someone a noogie! | ~noogie @user | playful
+smell | Smell someone or something! | ~smell @user | playful
+lick | lick someone or something! | ~lick @user | playful
+kick | Kick someone! | ~kick @user | playful
+chop | Karate chop someone! | ~chop @user | playful
 spray | Spray someone with water! | ~spray @user | playful
 snek | Post a random snek image | ~snek | playful
 pun | Generate a joke | ~pun | pun
