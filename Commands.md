@@ -49,6 +49,7 @@ FUN COMMANDS | DESCRIPTION | USAGE| ROLE REQUIRED
 --- | --- | ---|---
 8ball | Ask the 8ball a yes or no question, get an answer! | ~8ball (question) | No role required
 zii | 8ball clone, with personality! | ~zii (question) | zii
+nick | Give yourself a random name, or choose one | ~nick (optional name) | No role required
 roll | Roll a dice, receive a random number! | ~roll 1d20) | No role required
 pick | Use DrawBot to choose things for you | ~pick choice 1, choice 2 | No role required
 lewd | Post a random lewd reaction | ~lewd | No role required
