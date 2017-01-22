@@ -29,6 +29,7 @@ Scene | Get a random scene to draw/paint! | ~scene | No role required
 Outfit | Generate a random outfit for you, or your character! | ~outfit | No role required
 Pokemon | Gets a random pokemon for you to draw | ~pokemon | No role required
 Pokevs | Get two random pokemon to fight! | ~pokevs | no role required
+pokeball | Catch things with pokeballs! | ~pokeball @user/something | playful
 Colour | Generate a random set of complementary colours! | ~colour | No role required
 Color | Generate a random set of complementary colors! You Yankee! | ~color | No role required
 Colourshade | Generate shades of a random character | ~colourshade | No role required
