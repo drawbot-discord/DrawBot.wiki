@@ -79,6 +79,7 @@ Sit | Sit somewhere! | ~sit message | playful
 Tease | Tease someone, you meanie! | ~tease @user | playful
 Whip | whip someone! | ~whip @user | playful
 Murder | Murder someone! | ~murder @user | playful
+Squish | Squish things! | ~squish @user | playful
 Spray | Spray someone with water! | ~spray @user | playful
 Snek | Post a random snek image | ~snek | playful
 Pun | Generate a joke | ~pun | pun
