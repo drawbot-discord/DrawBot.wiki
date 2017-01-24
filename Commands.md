@@ -77,7 +77,8 @@ Pat | Pat someone! | ~pat @user | playful
 Pet | Pet someone! | ~pet @user | playful
 Sit | Sit somewhere! | ~sit message | playful
 Tease | Tease someone, you meanie! | ~tease @user | playful
-Whip | whip someone! | ~whip @user | playful
+Whip | Whip someone! | ~whip @user | playful
+Kiss | Kiss someone! | ~kiss @user | playful
 Murder | Murder someone! | ~murder @user | playful
 Squish | Squish things! | ~squish @user | playful
 Spray | Spray someone with water! | ~spray @user | playful
