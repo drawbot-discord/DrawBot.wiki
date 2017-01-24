@@ -64,7 +64,6 @@ Hump | Hump someone! | ~hump @user | playful
 Lean | Lean on something, or someone!| ~lean @user | playful
 Bite | Bite someone! | ~bite @user | playful
 Smack | Smack someone! | ~smack @user | playful
-Squish | Squish someone! | ~squish @user | playful
 Punch | Punch someone! | ~punch @user | playful
 Noogie | Give someone a noogie! | ~noogie @user | playful
 Smell | Smell someone or something! | ~smell @user | playful
