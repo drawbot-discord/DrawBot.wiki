@@ -1,1 +1,1 @@
-Have some questions about the usage of DrawBot? No worries!
+**Have some questions about the usage of DrawBot? No worries!**
