@@ -1,6 +1,4 @@
-**Drawbot hosts many different commands, and some might not be for your server.  **  
-That's ok!**  
-**You can limit what DrawBot can do by giving, or taking away, roles!**  
+
 **Below is what commands do, or do not, require roles to work.**
 
 
