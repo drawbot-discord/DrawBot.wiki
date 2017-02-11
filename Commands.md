@@ -24,8 +24,8 @@ ___
 
 UTILITY COMMANDS | DESCRIPTION | USAGE | ROLE REQUIRED
 ---|---|---|---
-Serverstat | Get general information about your server | ~serverstat | none
-Userstat | Get general information about you | ~userstat | none
+Serverstat | Get general information about your server | ~serverstat | no role required
+Userstat | Get general information about you | ~userstat | no role required
 ___
 ART COMMANDS | DESCRIPTION | USAGE | ROLE REQUIRED
 ---|----|----|----|---
