@@ -22,6 +22,11 @@ Commands | Gets a list of commands | ~commands | No role required
 Info | Gives a small summary about Drawbot | ~info | No role required
 ___
 
+UTILITY COMMANDS | DESCRIPTION | USAGE | ROLE REQUIRED
+---|---|---|---
+Serverstat | Get general information about your server | ~serverstat | none
+Userstat | Get general information about you | ~userstat | none
+___
 ART COMMANDS | DESCRIPTION | USAGE | ROLE REQUIRED
 ---|----|----|----|---
 Draw | Generate a random thing to draw! | ~draw | No role required
