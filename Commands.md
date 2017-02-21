@@ -26,6 +26,7 @@ UTILITY COMMANDS | DESCRIPTION | USAGE | ROLE REQUIRED
 ---|---|---|---
 Serverstat | Get general information about your server | ~serverstat | no role required
 Userstat | Get general information about you | ~userstat | no role required
+Reg | Registers your user account with DrawBot, allowing you to use the banking system! | ~reg | No role required
 ___
 ART COMMANDS | DESCRIPTION | USAGE | ROLE REQUIRED
 ---|----|----|----|---
