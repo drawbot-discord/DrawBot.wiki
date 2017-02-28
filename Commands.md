@@ -37,7 +37,7 @@ Scene | Get a random scene to draw/paint! | ~scene | No role required
 Outfit | Generate a random outfit for you, or your character! | ~outfit | No role required
 Pokemon | Gets a random pokemon for you to draw | ~pokemon | No role required
 Pokevs | Get two random pokemon to fight! | ~pokevs | no role required
-Pokeball | Catch things with pokeballs! | ~pokeball @user/something | playful
+Pokeball | Catch things with pokeballs! | ~pokeball @user/something | `playful` or `unlocksfw`
 Colour | Generate a random set of complementary colours! | ~colour | No role required
 Color | Generate a random set of complementary colors! You Yankee! | ~color | No role required
 Colourshade | Generate shades of a random character | ~colourshade | No role required
@@ -47,7 +47,7 @@ Fantasynames | Generate a random fantasy name! | ~fantasyname | No role required
 Randomchar | Generate a random fantasy character (Pathfinder/DnD) | ~randomchar | No role required
 Pc | Generate a random fantasy character (Pathfinder/DnD) | ~pc | No role required
 Study | Generate a random bodypart to practice drawing! | ~study | No role required
-Fpose | Generate a random female image as a drawing reference (NSFW) | ~fpose | nsfw
+Fpose | Generate a random female image as a drawing reference (NSFW) | ~fpose | `nsfw` or `unlocknsfw`
 Poses | Get two lists of poses to draw from! (Use ~roll # to choose) | ~poses | No role required
 Refs | Get the reference of a fellow artist! | ~refs @user | No role required
 Addref | Add a reference for you/your character! | ~addref (image link) | No role required
@@ -57,52 +57,52 @@ ___
 FUN COMMANDS | DESCRIPTION | USAGE| ROLE REQUIRED
 --- | --- | ---|---
 8ball | Ask the 8ball a yes or no question, get an answer! | ~8ball (question) | No role required
-Eris| 8ball clone, with personality! | ~eris (Yes or No question) | Eris
+Eris| 8ball clone, with personality! | ~eris (Yes or No question) | `eris` or `unlocksfw`
 Nick | Give yourself a random name, or choose one | ~nick (optional name) clear your name with ~nick clear | No role required
 Roll | Roll a dice, receive a random number! | ~roll 1d20) | No role required
 Pick | Use DrawBot to choose things for you | ~pick choice 1, choice 2 | No role required
 Lewd | Post a random lewd reaction | ~lewd | No role required
-Wave | Wave at someone! | ~wave @user | playful
-Boop | Boop someone! | ~boop @user | playful
-Slap | Slap someone! | ~slap @user | playful
-Rub | Rub someone! | ~rub @user | playful
-Grope | Grope someone! | ~grope @user | playful
-Hug | Hug someone! | ~hug @user | playful
-Hump | Hump someone! | ~hump @user | playful
-Lean | Lean on something, or someone!| ~lean @user | playful
-Bite | Bite someone! | ~bite @user | playful
-Smack | Smack someone! | ~smack @user | playful
-Punch | Punch someone! | ~punch @user | playful
-Noogie | Give someone a noogie! | ~noogie @user | playful
-Smell | Smell someone or something! | ~smell @user | playful
-Lick | lick someone or something! | ~lick @user | playful
-Kick | Kick someone! | ~kick @user | playful
-Chop | Karate chop someone! | ~chop @user | playful
-Squeeze | Squeeze someone! | ~squeeze@user | playful
-Arrest | Arrest someone! | ~arrest @user | playful
-Sharpie | Draw with a sharpie! | ~sharpie @user | playful
-Dance | Dance with someone! | ~dance @user | playful
-Pat | Pat someone! | ~pat @user | playful
-Pet | Pet someone! | ~pet @user | playful
-Sit | Sit somewhere! | ~sit message | playful
-Tease | Tease someone, you meanie! | ~tease @user | playful
-Whip | Whip someone! | ~whip @user | playful
-Kiss | Kiss someone! | ~kiss @user | playful
-Murder | Murder someone! | ~murder @user | playful
-Squish | Squish things! | ~squish @user | playful
-Spray | Spray someone with water! | ~spray @user | playful
-Snek | Post a random snek image | ~snek | playful
-Pun | Generate a joke | ~pun | pun
-Told | Post a list telling someone how told they are | ~told | spam
-Rekt | Post a list of how rekt someone is | ~rekt | spam
+Wave | Wave at someone! | ~wave @user | `playful` or `unlocksfw`
+Boop | Boop someone! | ~boop @user | `playful` or `unlocksfw`
+Slap | Slap someone! | ~slap @user | `playful` or `unlocksfw`
+Rub | Rub someone! | ~rub @user | `playful` or `unlocksfw`
+Grope | Grope someone! | ~grope @user | `playful` or `unlocksfw`
+Hug | Hug someone! | ~hug @user | `playful` or `unlocksfw`
+Hump | Hump someone! | ~hump @user | `playful` or `unlocksfw`
+Lean | Lean on something, or someone!| ~lean @user | `playful` or `unlocksfw`
+Bite | Bite someone! | ~bite @user | `playful` or `unlocksfw`
+Smack | Smack someone! | ~smack @user | `playful` or `unlocksfw`
+Punch | Punch someone! | ~punch @user | `playful` or `unlocksfw`
+Noogie | Give someone a noogie! | ~noogie @user | `playful` or `unlocksfw`
+Smell | Smell someone or something! | ~smell @user | `playful` or `unlocksfw`
+Lick | lick someone or something! | ~lick @user | `playful` or `unlocksfw`
+Kick | Kick someone! | ~kick @user | `playful` or `unlocksfw`
+Chop | Karate chop someone! | ~chop @user | `playful` or `unlocksfw`
+Squeeze | Squeeze someone! | ~squeeze@user | `playful` or `unlocksfw`
+Arrest | Arrest someone! | ~arrest @user | `playful` or `unlocksfw`
+Sharpie | Draw with a sharpie! | ~sharpie @user | `playful` or `unlocksfw`
+Dance | Dance with someone! | ~dance @user | `playful` or `unlocksfw`
+Pat | Pat someone! | ~pat @user | `playful` or `unlocksfw`
+Pet | Pet someone! | ~pet @user | `playful` or `unlocksfw`
+Sit | Sit somewhere! | ~sit message | `playful` or `unlocksfw`
+Tease | Tease someone, you meanie! | ~tease @user | `playful` or `unlocksfw`
+Whip | Whip someone! | ~whip @user | `playful` or `unlocksfw`
+Kiss | Kiss someone! | ~kiss @user | `playful` or `unlocksfw`
+Murder | Murder someone! | ~murder @user | `playful` or `unlocksfw`
+Squish | Squish things! | ~squish @user | `playful` or `unlocksfw`
+Spray | Spray someone with water! | ~spray @user | `playful` or `unlocksfw`
+Snek | Post a random snek image | ~snek | `playful` or `unlocksfw`
+Pun | Generate a joke | ~pun | `pun` or `unlocksfw`
+Told | Post a list telling someone how told they are | ~told | `spam` or `unlocksfw`
+Rekt | Post a list of how rekt someone is | ~rekt | `spam` or `unlocksfw`
 Pout | Posts a random pouty face | ~pout | No role required
-E621 | Search for an image on e621.net | ~e621 (search item) | e621
-Joke | Tells and offensive joke | ~joke | offensive
+E621 | Search for an image on e621.net | ~e621 (search item) | `e621` or `unlocknsfw`
+Joke | Tells and offensive joke | ~joke | `offensive` or `unlocknsfw`
 ___
 
 ###DrawBot also hosts a currency system for when you want to give a friend or artist some other kind of feedback for their art! Everyone likes getting hearts!  
 
 BANK COMMANDS | DESCRIPTION | USAGE | ROLE REQUIRED
 ---|---|---|---
-Bank | Fetches your current bank balance, or another user | ~bank / ~bank @user | banker
-Give | Give your friends hearts or salt! | ~give @user (amount) (hearts/salt) | banker
+Bank | Fetches your current bank balance, or another user | ~bank / ~bank @user | `banker` or `unlocksfw`
+Give | Give your friends hearts or salt! | ~give @user (amount) (hearts/salt) | `banker` or `unlocksfw`
