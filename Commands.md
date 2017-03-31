@@ -16,7 +16,7 @@ That's ok!**
 
 
 HELP COMMANDS| DESCRIPTION | USAGE | ROLE REQUIRED
----|----|----|----|---
+---|----|----|----|
 Help | Get info about other commands | ~help (command) | No role required
 Commands | Gets a list of commands | ~commands | No role required
 Info | Gives a small summary about Drawbot | ~info | No role required
