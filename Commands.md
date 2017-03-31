@@ -29,7 +29,7 @@ Userstat | Get general information about you | ~userstat | no role required
 Reg | Registers your user account with DrawBot, allowing you to use the banking system! | ~reg | No role required
 ___
 ART COMMANDS | DESCRIPTION | USAGE | ROLE REQUIRED
----|----|----|----|---
+---|----|----|----|
 Draw | Generate a random thing to draw! | ~draw | No role required
 DrawLewd | Generate a random lewd thing to draw! | ~drawlewd | `lewd` or `unlocknsfw`
 DrawCombo | Generate a more random thing to draw! | ~drawcombo | No role required
