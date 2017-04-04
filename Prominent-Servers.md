@@ -7,7 +7,6 @@ Some of them don't have full permissions and some do. If you want your server li
 
 Server Name | Link | Permissions
 --- | --- | ---
-Creationism Corner | [Invite Link](https://discord.gg/GRFNFWE) | Some
 Procrastinating Artists | Private | Some
 
 ***
