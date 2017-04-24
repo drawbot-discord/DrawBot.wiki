@@ -77,6 +77,7 @@ Noogie | Give someone a noogie! | ~noogie @user | `playful` or `unlocksfw`
 Smell | Smell someone or something! | ~smell @user | `playful` or `unlocksfw`
 Lick | lick someone or something! | ~lick @user | `playful` or `unlocksfw`
 Kick | Kick someone! | ~kick @user | `playful` or `unlocksfw`
+Spank | Spank someone! | ~spank @user | `playful` or `unlocksfw`
 Chop | Karate chop someone! | ~chop @user | `playful` or `unlocksfw`
 Squeeze | Squeeze someone! | ~squeeze@user | `playful` or `unlocksfw`
 Arrest | Arrest someone! | ~arrest @user | `playful` or `unlocksfw`
