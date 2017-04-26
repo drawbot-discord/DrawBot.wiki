@@ -98,7 +98,7 @@ Told | Post a list telling someone how told they are | ~told | `spam` or `unlock
 Rekt | Post a list of how rekt someone is | ~rekt | `spam` or `unlocksfw`
 Pout | Posts a random pouty face | ~pout | No role required
 E621 | Search for an image on e621.net | ~e621 (search item) | `e621` or `unlocknsfw`
-R34 | Search for an image on paheal | ~r34 (search item) | `r34` or `unlocknsfw`
+R34 | Search for an image on rule34.paheal.net | ~r34 (search item) | `r34` or `unlocknsfw`
 Joke | Tells and offensive joke | ~joke | `offensive` or `unlocknsfw`
 ___
 
