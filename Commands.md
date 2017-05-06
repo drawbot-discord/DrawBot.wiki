@@ -59,7 +59,7 @@ FUN COMMANDS | DESCRIPTION | USAGE| ROLE REQUIRED
 8ball | Ask the 8ball a yes or no question, get an answer! | ~8ball (question) | No role required
 Eris| 8ball clone, with personality! | ~eris (Yes or No question) | `eris` or `unlocksfw`
 Nick | Give yourself a random name, or choose one | ~nick (optional name) clear your name with ~nick clear | No role required
-Roll | Roll a dice, receive a random number! | ~roll 1d20) | No role required
+Roll | Roll a dice, receive a random number! | ~roll (1d20) | No role required
 Pick | Use DrawBot to choose things for you | ~pick choice 1, choice 2 | No role required
 Lewd | Post a random lewd reaction | ~lewd | No role required
 Wave | Wave at someone! | ~wave @user | `playful` or `unlocksfw`
