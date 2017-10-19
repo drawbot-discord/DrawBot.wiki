@@ -1,4 +1,4 @@
-# **DrawBot Permission Requirements**  
+
 DrawBot does some really cool things but some of those cool things require elevated permissions  to perform. Below is a list of what permissions are needed and why they're needed.
 ___
   
