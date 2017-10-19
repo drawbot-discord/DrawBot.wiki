@@ -1,4 +1,4 @@
-# **DrawBot FAQ**  
+
 A lot of people have many different questions, and not all are obvious. Below you'll find some useful answers to some of the most common questions.
 ___
   
