@@ -100,6 +100,7 @@ Pout | Posts a random pouty face | ~pout | No role required
 E621 | Search for an image on e621.net | ~e621 (search item) | `e621` or `unlocknsfw`
 Paheal| Search for an image on rule34.paheal.net | ~paheal (search item) | `r34` or `unlocknsfw`
 Joke | Tells and offensive joke | ~joke | `offensive` or `unlocknsfw`
+Fight | Roll some dice and fight something! | ~fight `something` | No role required
 ___
 
 ###DrawBot also hosts a currency system for when you want to give a friend or artist some other kind of feedback for their art! Everyone likes getting hearts!  
