@@ -15,4 +15,4 @@ Person | Role
 
 
 Got questions, concerns, or suggestions?   
-[Come hang out in the DB Discord sever!](https://discord.gg/u3a2Ck9)
+[Come hang out in the DB Discord sever!](https://discord.gg/rYJrhSH)
