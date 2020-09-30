@@ -33,7 +33,6 @@ ART COMMANDS | DESCRIPTION | USAGE | ROLE REQUIRED
 ---|----|----|----|
 Draw | Generate a random thing to draw! | ~draw | No role required
 DrawLewd | Generate a random lewd thing to draw! | ~drawlewd | `lewd` or `unlocknsfw`
-DrawCombo | Generate a more random thing to draw! | ~drawcombo | No role required
 Scene | Get a random scene to draw/paint! | ~scene | No role required
 Outfit | Generate a random outfit for you, or your character! | ~outfit | No role required
 Pokemon | Gets a random pokemon for you to draw | ~pokemon | No role required
