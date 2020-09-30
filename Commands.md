@@ -1,7 +1,8 @@
 # Welcome to the DrawBot wiki!
 ### This bot is undergoing a full rewrite, this page will be updated once that is done!
 With that said, some of this info **may be out of date**, if a command doesn't work, it might have been removed!\
-Feel free to join our [support server](https://discord.gg/rYJrhSH) and ask about it, we don't bite! 
+Feel free to join our [support server](https://discord.gg/rYJrhSH) and ask about it, we don't bite!\
+Also don't be shy about asking for new commands or features that you want to see with the rewrite!
   
 ### If you've come looking for DrawBot's commands and explanations you've come to the right place!
 DrawBot has an extensive list of commands. Ranging from art related ones to fun silly ones.  
