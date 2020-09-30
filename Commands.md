@@ -107,7 +107,7 @@ Joke | Tells and offensive joke | ~joke | `offensive` or `unlocknsfw`
 Fight | Roll some dice and fight something! | ~fight `something` | No role required
 ___
 
-###DrawBot also hosts a currency system for when you want to give a friend or artist some other kind of feedback for their art! Everyone likes getting hearts!  
+### DrawBot also hosts a currency system for when you want to give a friend or artist some other kind of feedback for their art! Everyone likes getting hearts!  
 
 BANK COMMANDS | DESCRIPTION | USAGE | ROLE REQUIRED
 ---|---|---|---
